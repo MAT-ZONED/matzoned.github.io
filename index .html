@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Matthew | Social Media Manager & Virtual Assistant</title>
+<meta name="description" content="Matthew is a social media manager and virtual assistant with 3+ years of experience and a 5.0 rating on Fiverr and Upwork. Instagram, TikTok, LinkedIn, Meta ads and admin support for small businesses." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink:#0E1626;
+  --ink-2:#16213A;
+  --paper:#F7F9FC;
+  --card:#FFFFFF;
+  --cobalt:#2E5BFF;
+  --cobalt-soft:#EAF0FF;
+  --amber:#FFB43A;
+  --slate:#5B6B84;
+  --line:#DDE4EF;
+  --line-dark:rgba(255,255,255,.12);
+  --radius:18px;
+  --font-display:'Sora',sans-serif;
+  --font-body:'Instrument Sans',sans-serif;
+  --font-mono:'IBM Plex Mono',monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+body{
+  font-family:var(--font-body);
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--cobalt);color:#fff}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:1140px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:4px}
+
+/* ---------- eyebrow / section headers ---------- */
+.eyebrow{
+  font-family:var(--font-mono);
+  font-size:.72rem;
+  font-weight:600;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--cobalt);
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--cobalt);display:inline-block}
+.section-head{margin-bottom:56px;max-width:640px}
+.section-head h2{
+  font-family:var(--font-display);
+  font-size:clamp(1.8rem,3.6vw,2.6rem);
+  font-weight:700;
+  line-height:1.18;
+  margin-top:14px;
+  letter-spacing:-.02em;
+}
+.section-head h2 em{font-style:normal;color:var(--cobalt)}
+.section-head p{margin-top:14px;color:var(--slate);font-size:1.02rem}
+section{padding:96px 0}
+
+/* ---------- nav ---------- */
+header{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  transition:background .3s,box-shadow .3s;
+}
+header.scrolled{background:rgba(14,22,38,.92);backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line-dark)}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  height:72px;
+}
+.logo{
+  font-family:var(--font-display);
+  font-weight:800;font-size:1.2rem;color:#fff;letter-spacing:-.02em;
+  display:flex;align-items:center;gap:10px;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--amber);display:inline-block}
+.nav-links{display:flex;gap:30px;list-style:none;align-items:center}
+.nav-links a{
+  color:rgba(255,255,255,.72);font-size:.92rem;font-weight:500;
+  transition:color .2s;
+}
+.nav-links a:hover{color:#fff}
+.nav-cta{
+  background:var(--cobalt);color:#fff!important;
+  padding:10px 20px;border-radius:999px;font-weight:600;
+  transition:transform .2s,box-shadow .2s;
+}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(46,91,255,.4)}
+.menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.menu-btn span{display:block;width:24px;height:2px;background:#fff;margin:5px 0;transition:.3s}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 500px at 85% -10%, rgba(46,91,255,.28), transparent 60%),
+    radial-gradient(600px 400px at -10% 110%, rgba(255,180,58,.12), transparent 60%),
+    var(--ink);
+  color:#fff;
+  padding:172px 0 0;
+  overflow:hidden;
+  position:relative;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+  padding-bottom:110px;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--font-mono);font-size:.74rem;font-weight:500;letter-spacing:.08em;
+  border:1px solid var(--line-dark);border-radius:999px;
+  padding:7px 16px;color:rgba(255,255,255,.85);
+  background:rgba(255,255,255,.05);
+}
+.badge .pulse{
+  width:8px;height:8px;border-radius:50%;background:#3DDC84;position:relative;
+}
+.badge .pulse::after{
+  content:"";position:absolute;inset:-4px;border-radius:50%;
+  border:1px solid #3DDC84;animation:pulse 2s infinite;
+}
+@keyframes pulse{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.6);opacity:0}}
+.hero h1{
+  font-family:var(--font-display);
+  font-size:clamp(2.4rem,5.4vw,3.9rem);
+  font-weight:800;line-height:1.08;letter-spacing:-.03em;
+  margin:26px 0 22px;
+}
+.hero h1 .accent{color:var(--amber)}
+.hero h1 .outline{
+  color:transparent;
+  -webkit-text-stroke:1.5px rgba(255,255,255,.85);
+}
+.hero p.lead{
+  color:rgba(255,255,255,.72);font-size:1.08rem;max-width:480px;
+}
+.hero-actions{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  font-weight:600;font-size:.96rem;
+  padding:14px 28px;border-radius:999px;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--cobalt);color:#fff;box-shadow:0 10px 26px rgba(46,91,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(46,91,255,.5)}
+.btn-ghost{border:1px solid var(--line-dark);color:#fff;background:rgba(255,255,255,.04)}
+.btn-ghost:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:40px;margin-top:48px}
+.hero-stats .stat b{
+  font-family:var(--font-display);font-size:1.7rem;font-weight:700;display:block;
+}
+.hero-stats .stat b .star{color:var(--amber)}
+.hero-stats .stat span{
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}
+
+/* hero: scheduled-post cards (signature) */
+.post-stack{position:relative;height:460px}
+.post-card{
+  position:absolute;width:min(310px,80%);
+  background:var(--card);color:var(--ink);
+  border-radius:16px;padding:18px 20px;
+  box-shadow:0 24px 60px rgba(5,10,25,.45);
+  transition:transform .35s ease;
+  will-change:transform;
+}
+.post-card:hover{transform:translateY(-8px) rotate(0deg)!important;z-index:9}
+.post-card .pc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.pc-platform{
+  display:inline-flex;align-items:center;gap:8px;
+  font-weight:600;font-size:.86rem;
+}
+.pc-icon{
+  width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
+  color:#fff;font-family:var(--font-display);font-weight:700;font-size:.8rem;
+}
+.pc-time{font-family:var(--font-mono);font-size:.68rem;color:var(--slate);letter-spacing:.06em}
+.post-card p{font-size:.86rem;color:#33415C;line-height:1.5}
+.pc-meta{
+  display:flex;gap:16px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line);
+  font-family:var(--font-mono);font-size:.68rem;color:var(--slate);
+}
+.pc-meta b{color:var(--cobalt);font-weight:600}
+.pc-tag{
+  font-family:var(--font-mono);font-size:.62rem;font-weight:600;letter-spacing:.1em;
+  padding:3px 9px;border-radius:999px;text-transform:uppercase;
+}
+.tag-live{background:#E6F9EE;color:#0E9F5B}
+.tag-sched{background:var(--cobalt-soft);color:var(--cobalt)}
+.card-1{top:0;left:4%;transform:rotate(-4deg);z-index:3}
+.card-2{top:150px;right:0;transform:rotate(3deg);z-index:2}
+.card-3{top:300px;left:10%;transform:rotate(-2deg);z-index:1}
+@keyframes floaty{0%,100%{margin-top:0}50%{margin-top:-10px}}
+.card-1{animation:floaty 6s ease-in-out infinite}
+.card-2{animation:floaty 7s ease-in-out infinite .8s}
+.card-3{animation:floaty 6.5s ease-in-out infinite 1.6s}
+
+/* platform ticker */
+.ticker-wrap{
+  border-top:1px solid var(--line-dark);
+  background:rgba(255,255,255,.03);
+  overflow:hidden;padding:16px 0;position:relative;
+}
+.ticker{display:flex;gap:56px;width:max-content;animation:ticker 28s linear infinite}
+.ticker span{
+  font-family:var(--font-mono);font-size:.78rem;font-weight:500;letter-spacing:.2em;
+  text-transform:uppercase;color:rgba(255,255,255,.5);
+  display:flex;align-items:center;gap:56px;white-space:nowrap;
+}
+.ticker span i{font-style:normal;color:var(--amber)}
+@keyframes ticker{to{transform:translateX(-50%)}}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.about-copy p{color:#33415C;margin-bottom:18px;font-size:1.03rem}
+.fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.fact{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.fact:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(14,22,38,.08);border-color:var(--cobalt)}
+.fact .f-icon{font-size:1.4rem;margin-bottom:10px;display:block}
+.fact b{font-family:var(--font-display);font-size:.95rem;font-weight:600;display:block;margin-bottom:4px}
+.fact span{font-size:.85rem;color:var(--slate)}
+
+/* ---------- experience ---------- */
+.exp{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.timeline{position:relative;max-width:860px}
+.timeline::before{
+  content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--cobalt),var(--line));
+}
+.t-item{position:relative;padding:0 0 48px 52px}
+.t-item:last-child{padding-bottom:0}
+.t-item::before{
+  content:"";position:absolute;left:3px;top:6px;width:18px;height:18px;border-radius:50%;
+  background:var(--paper);border:3px solid var(--cobalt);
+}
+.t-num{
+  font-family:var(--font-mono);font-size:.68rem;font-weight:600;color:var(--slate);
+  letter-spacing:.16em;text-transform:uppercase;
+}
+.t-item h3{font-family:var(--font-display);font-size:1.22rem;font-weight:700;margin:6px 0 2px;letter-spacing:-.01em}
+.t-org{font-weight:600;color:var(--cobalt);font-size:.95rem}
+.t-item p{color:#33415C;margin-top:12px;font-size:.98rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{
+  font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.05em;
+  background:var(--cobalt-soft);color:var(--cobalt);
+  padding:5px 12px;border-radius:999px;
+}
+.chip.warm{background:#FFF3DE;color:#B87400}
+
+/* ---------- work samples ---------- */
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px}
+.work-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(14,22,38,.1)}
+.w-thumb{
+  aspect-ratio:16/10;position:relative;display:grid;place-items:center;
+  color:#fff;overflow:hidden;
+}
+.w-thumb img{width:100%;height:100%;object-fit:cover}
+.w-ph{
+  text-align:center;font-family:var(--font-display);font-weight:800;
+  font-size:2rem;letter-spacing:-.02em;opacity:.92;
+}
+.w-ph small{
+  display:block;font-family:var(--font-mono);font-weight:500;font-size:.62rem;
+  letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-top:6px;
+}
+.w-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.w-tag{
+  font-family:var(--font-mono);font-size:.64rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--cobalt);
+}
+.work-card h3{font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin:8px 0 8px;letter-spacing:-.01em}
+.work-card .w-body p{font-size:.9rem;color:var(--slate);flex:1}
+.w-result{
+  margin-top:14px;padding-top:12px;border-top:1px solid var(--line);
+  font-family:var(--font-mono);font-size:.7rem;color:var(--slate);letter-spacing:.04em;
+}
+.w-result b{color:var(--cobalt);font-weight:600}
+
+/* ---------- skills ---------- */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.skill{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px;position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.skill::after{
+  content:"";position:absolute;left:0;top:0;height:100%;width:4px;
+  background:var(--cobalt);transform:scaleY(0);transform-origin:top;transition:transform .3s;
+}
+.skill:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(14,22,38,.09);border-color:transparent}
+.skill:hover::after{transform:scaleY(1)}
+.skill .s-icon{
+  width:46px;height:46px;border-radius:13px;background:var(--cobalt-soft);
+  display:grid;place-items:center;font-size:1.3rem;margin-bottom:16px;
+}
+.skill h3{font-family:var(--font-display);font-size:1.05rem;font-weight:700;margin-bottom:8px;letter-spacing:-.01em}
+.skill p{font-size:.9rem;color:var(--slate)}
+
+/* ---------- certifications ---------- */
+.certs{background:var(--ink);color:#fff}
+.certs .section-head h2 em{color:var(--amber)}
+.certs .section-head p{color:rgba(255,255,255,.6)}
+.cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.cert{
+  background:var(--ink-2);border:1px solid var(--line-dark);border-radius:var(--radius);
+  padding:26px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .25s,border-color .25s,background .25s;
+}
+.cert:hover{transform:translateY(-5px);border-color:rgba(255,180,58,.5)}
+.cert .c-issuer{
+  font-family:var(--font-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--amber);
+}
+.cert h3{font-family:var(--font-display);font-size:1.02rem;font-weight:600;line-height:1.35}
+.cert p{font-size:.86rem;color:rgba(255,255,255,.6);flex:1}
+.cert a{
+  font-family:var(--font-mono);font-size:.74rem;font-weight:600;color:#fff;
+  display:inline-flex;align-items:center;gap:6px;margin-top:6px;
+  border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:2px;width:max-content;
+  transition:color .2s,border-color .2s;
+}
+.cert a:hover{color:var(--amber);border-color:var(--amber)}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.svc{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px;transition:transform .25s,box-shadow .25s;position:relative;
+}
+.svc:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(14,22,38,.09)}
+.svc .s-num{
+  font-family:var(--font-mono);font-size:.72rem;font-weight:600;color:var(--slate);
+  letter-spacing:.14em;
+}
+.svc h3{font-family:var(--font-display);font-size:1.1rem;font-weight:700;margin:12px 0 10px;letter-spacing:-.01em}
+.svc p{font-size:.92rem;color:var(--slate)}
+.svc:hover .s-num{color:var(--cobalt)}
+
+/* ---------- reviews ---------- */
+.reviews{background:#fff;border-top:1px solid var(--line)}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:20px}
+.rev-card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px;display:flex;flex-direction:column;gap:14px;
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.rev-card:hover{transform:translateY(-4px);border-color:var(--cobalt);box-shadow:0 14px 34px rgba(14,22,38,.07)}
+.rev-stars{color:var(--amber);letter-spacing:2px;font-size:.95rem}
+.rev-text{font-size:.95rem;color:#33415C;flex:1;font-style:italic}
+.rev-client{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.rev-av{
+  width:40px;height:40px;border-radius:50%;flex-shrink:0;
+  background:var(--cobalt);color:#fff;display:grid;place-items:center;
+  font-family:var(--font-display);font-weight:700;font-size:.95rem;
+}
+.rev-client div b{display:block;font-size:.9rem;font-weight:600}
+.rev-client div span{
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--slate);
+}
+.plat-row{display:flex;gap:20px;flex-wrap:wrap;margin-top:48px}
+.plat-card{
+  flex:1;min-width:220px;background:var(--paper);border:1px solid var(--line);
+  border-radius:var(--radius);padding:30px;text-align:center;
+  transition:transform .25s,border-color .25s;
+}
+.plat-card:hover{transform:translateY(-4px);border-color:var(--cobalt)}
+.plat-card b{font-family:var(--font-display);font-size:1.25rem;font-weight:700;display:block}
+.plat-card .stars{color:var(--amber);letter-spacing:3px;margin:8px 0 4px}
+.plat-card span{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--slate)}
+.plat-note{margin-top:26px;color:var(--slate);max-width:620px;font-size:.95rem}
+
+/* ---------- contact ---------- */
+.contact{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.contact::before{
+  content:"";position:absolute;width:600px;height:600px;border-radius:50%;
+  background:radial-gradient(circle,rgba(46,91,255,.25),transparent 65%);
+  top:-200px;right:-150px;
+}
+.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;position:relative}
+.contact h2{
+  font-family:var(--font-display);font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;
+  line-height:1.15;letter-spacing:-.02em;margin-top:14px;
+}
+.contact h2 em{font-style:normal;color:var(--amber)}
+.contact p.lead{color:rgba(255,255,255,.68);margin-top:18px;max-width:520px;font-size:1.03rem}
+.contact-actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.contact-card{
+  background:var(--ink-2);border:1px solid var(--line-dark);border-radius:var(--radius);
+  padding:32px;align-self:start;
+}
+.contact-card h3{font-family:var(--font-display);font-size:1rem;font-weight:700;margin-bottom:20px}
+.c-row{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line-dark)}
+.c-row:last-child{border:0}
+.c-row .ci{
+  width:40px;height:40px;border-radius:12px;background:rgba(46,91,255,.18);
+  display:grid;place-items:center;font-size:1.05rem;flex-shrink:0;
+}
+.c-row div span{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);display:block}
+.c-row div a,.c-row div b{font-size:.94rem;font-weight:500;color:#fff;word-break:break-all}
+.c-row div a:hover{color:var(--amber)}
+
+footer{background:var(--ink);border-top:1px solid var(--line-dark);padding:28px 0;color:rgba(255,255,255,.5)}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.85rem}
+.foot a:hover{color:#fff}
+
+/* ---------- reveal on scroll ---------- */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- responsive ---------- */
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;padding-bottom:80px}
+  .post-stack{height:420px;max-width:420px;margin:20px auto 0}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:720px){
+  .nav-links{
+    position:fixed;top:72px;left:0;right:0;
+    background:var(--ink);flex-direction:column;gap:0;
+    padding:12px 24px 24px;display:none;border-bottom:1px solid var(--line-dark);
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}
+  .nav-links a{display:block;padding:14px 0;font-size:1rem}
+  .nav-cta{text-align:center;margin-top:8px}
+  .menu-btn{display:block}
+  header{background:rgba(14,22,38,.96)}
+  section{padding:72px 0}
+  .hero{padding-top:130px}
+  .hero-stats{gap:26px;flex-wrap:wrap}
+  .fact-grid{grid-template-columns:1fr}
+  .post-stack{height:470px}
+  .card-1{left:0}
+  .card-3{left:6%}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header id="header">
+  <div class="container nav">
+    <a href="#hero" class="logo"><span class="dot"></span>Matthew.</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero" style="padding-top:172px;padding-bottom:0">
+  <div class="container hero-grid">
+    <div>
+      <span class="badge"><span class="pulse"></span>OPEN TO NEW CLIENTS · REMOTE</span>
+      <h1>Hi, I'm Matthew.<br />I run your <span class="outline">socials</span><br />so you <span class="accent">don't have to.</span></h1>
+      <p class="lead">For the past 3+ years I've managed social media for restaurants, agencies and small businesses, and handled the admin work that piles up behind them. I post on time, I reply fast, and I treat your page like it's mine.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Hire Me →</a>
+        <a class="btn btn-ghost" href="#work">See My Work</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>5.0<span class="star">★</span></b><span>Rating, all platforms</span></div>
+        <div class="stat"><b>3+</b><span>Years experience</span></div>
+        <div class="stat"><b>6</b><span>Platforms managed</span></div>
+      </div>
+    </div>
+
+    <div class="post-stack" aria-hidden="true">
+      <div class="post-card card-1">
+        <div class="pc-top">
+          <span class="pc-platform"><span class="pc-icon" style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)">IG</span>Instagram Reel</span>
+          <span class="pc-tag tag-live">Live</span>
+        </div>
+        <p>Behind-the-scenes reel is up 🎬. Hook lands in the first 2 seconds, CTA in the caption.</p>
+        <div class="pc-meta"><span>Status <b>Posted</b></span><span class="pc-time">Mon · 9:00</span></div>
+      </div>
+      <div class="post-card card-2">
+        <div class="pc-top">
+          <span class="pc-platform"><span class="pc-icon" style="background:#0A66C2">in</span>LinkedIn Article</span>
+          <span class="pc-tag tag-sched">Scheduled</span>
+        </div>
+        <p>B2B piece for a client, headline written for LinkedIn search, going out in the Tuesday morning slot.</p>
+        <div class="pc-meta"><span>Status <b>Queued</b></span><span class="pc-time">Tue · 8:30</span></div>
+      </div>
+      <div class="post-card card-3">
+        <div class="pc-top">
+          <span class="pc-platform"><span class="pc-icon" style="background:#010101">TT</span>TikTok Video</span>
+          <span class="pc-tag tag-live">Live</span>
+        </div>
+        <p>Trending audio plus niche keywords in the on-screen text. Comments already rolling in.</p>
+        <div class="pc-meta"><span>Status <b>Posted</b></span><span class="pc-time">Wed · 17:00</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <span>Instagram <i>✦</i> TikTok <i>✦</i> LinkedIn <i>✦</i> Facebook <i>✦</i> YouTube <i>✦</i> X (Twitter) <i>✦</i> Meta Ads <i>✦</i> Virtual Assistance <i>✦</i></span>
+      <span>Instagram <i>✦</i> TikTok <i>✦</i> LinkedIn <i>✦</i> Facebook <i>✦</i> YouTube <i>✦</i> X (Twitter) <i>✦</i> Meta Ads <i>✦</i> Virtual Assistance <i>✦</i></span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">About Me</span>
+      <h2>The short <em>version</em></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>I started out running Instagram pages for small businesses, mostly food brands that had great products and messy pages. Fixing that turned into a full-time job. Three years on, I've managed accounts across Instagram, TikTok, LinkedIn, Facebook, YouTube and X for clients in the UK, Canada and Nigeria.</p>
+        <p>Most people who hire me are dealing with the same things: posting only when they remember to, engagement that's gone flat, and a pile of DMs and emails nobody has time for. I take all of that off your plate. You get a content plan that actually gets posted, replies that go out the same day, and a monthly report you can read in five minutes.</p>
+        <p>When you need a hand outside of social media, I do that too. Inbox cleanup, scheduling, research, data entry. The boring stuff, done properly.</p>
+      </div>
+      <div class="fact-grid reveal">
+        <div class="fact"><span class="f-icon">📍</span><b>Available Worldwide</b><span>Fully remote, any timezone</span></div>
+        <div class="fact"><span class="f-icon">⭐</span><b>5-Star Rated</b><span>On Fiverr and Upwork</span></div>
+        <div class="fact"><span class="f-icon">🌐</span><b>Fluent English</b><span>Clear, fast communication</span></div>
+        <div class="fact"><span class="f-icon">📱</span><b>Fiverr & Upwork</b><span>Verified freelance profiles</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="exp">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Work History</span>
+      <h2>Where I've <em>worked</em></h2>
+    </div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <span class="t-num">2 Years · United Kingdom</span>
+        <h3>Social Media Manager</h3>
+        <span class="t-org">iNFINET Agency</span>
+        <p>I handled social media for several of the agency's clients at once. Day to day that meant planning content, editing Reels and TikToks in CapCut, designing graphics in Canva, and writing captions and LinkedIn articles that people actually searched for. Every week I pulled the numbers from Meta Business Suite and sent each client a plain-English report on what worked and what we'd change.</p>
+        <div class="chips"><span class="chip">Meta Ads Manager</span><span class="chip">CapCut</span><span class="chip">Canva</span><span class="chip">SEO Writing</span><span class="chip">Slack</span><span class="chip">Loom</span></div>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-num">4 Years · Canada</span>
+        <h3>Social Media Manager & Virtual Assistant</h3>
+        <span class="t-org">Phenom Marketology</span>
+        <p>I built and ran content calendars for Instagram, Facebook and YouTube, and looked after the community side: comments, DMs, reviews. Two TikTok accounts came to me at zero followers, and I grew both using TikTok SEO: searchable captions, on-screen keywords and the right choice of audio. I also worked with the copy team on LinkedIn posts and newsletters for their B2B clients.</p>
+        <div class="chips"><span class="chip">TikTok SEO</span><span class="chip">YouTube Studio</span><span class="chip">Community Management</span><span class="chip">LinkedIn Content</span></div>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-num">Nigeria · Catering Brand</span>
+        <h3>Social Media Manager</h3>
+        <span class="t-org">Baqers</span>
+        <p>Baqers is a catering brand here in Nigeria, and I ran their entire social presence. I created and scheduled food content for Instagram and Facebook, kept the feed consistent and appetising, and turned pages that were just sitting there into ones that actually brought in orders.</p>
+        <div class="chips"><span class="chip">Instagram</span><span class="chip">Facebook</span><span class="chip">Content Creation</span><span class="chip">Brand Identity</span><span class="chip">Canva</span></div>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-num">3+ Years · Global Clients</span>
+        <h3>Freelance SMM & Virtual Assistant</h3>
+        <span class="t-org">Fiverr & Upwork</span>
+        <p>Alongside everything above, I've freelanced on Fiverr and Upwork for over three years. Account management, content creation, Meta ads, admin support. Whatever the client needed, I handled it. I've kept a 5.0 rating on both platforms the whole time, mostly by doing two things well: delivering on time and replying fast.</p>
+        <div class="chips"><span class="chip warm">5-Star Rated</span><span class="chip">Social Media Management</span><span class="chip">Virtual Assistant</span><span class="chip">Meta Ads</span><span class="chip">Global Clients</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORK SAMPLES ================= -->
+<!--
+  ═══════════════════════════════════════════════════════════════
+  HOW TO ADD YOUR REAL WORK SAMPLES:
+  1. Take screenshots of real posts, feeds, or analytics dashboards
+     (crop out anything private like ad account IDs or client emails).
+  2. Create an "images" folder next to this file and save them there,
+     e.g. images/baqers-feed.jpg
+  3. For each card below, delete the <div class="w-ph">...</div>
+     placeholder and un-comment the <img> line, updating the filename.
+  4. If you have real numbers (followers gained, reach, orders), add
+     them to the "Result" line, but ONLY numbers you can back up
+     with a screenshot if a client asks.
+  ═══════════════════════════════════════════════════════════════
+-->
+<section id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Work Samples</span>
+      <h2>Some of my <em>recent work</em></h2>
+      <p>A few projects I'm able to show publicly. Happy to share more examples privately if you ask.</p>
+    </div>
+    <div class="work-grid">
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:linear-gradient(135deg,#F58529,#DD2A7B 55%,#8134AF)">
+          <!-- <img src="images/baqers-feed.jpg" alt="Baqers Instagram feed showing food content I created" /> -->
+          <span class="w-ph">Baqers<small>Instagram · Facebook</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">Full Account Management</span>
+          <h3>Food content for a catering brand</h3>
+          <p>I ran everything for Baqers: shot lists, editing, captions, scheduling and replies. Menu highlights, behind-the-scenes prep and weekly specials, posted consistently.</p>
+          <span class="w-result">Result: <b>a page that brings in orders, not just likes</b></span>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:#010101">
+          <!-- <img src="images/tiktok-growth.jpg" alt="TikTok analytics showing follower growth from zero" /> -->
+          <span class="w-ph">0 → Growth<small>TikTok</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">TikTok SEO</span>
+          <h3>Two accounts grown from zero</h3>
+          <p>Both accounts started with no followers. I grew them with TikTok SEO: keywords in captions and on-screen text, trending audio, and posting at the right times for the niche.</p>
+          <span class="w-result">Result: <b>two active accounts built from nothing</b></span>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:#0A66C2">
+          <!-- <img src="images/linkedin-article.jpg" alt="LinkedIn article I wrote for a B2B client" /> -->
+          <span class="w-ph">B2B<small>LinkedIn</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">SEO Writing</span>
+          <h3>LinkedIn articles that get found</h3>
+          <p>Articles and captions for agency clients at iNFINET, written around what their buyers actually search for on LinkedIn, not just filler for the feed.</p>
+          <span class="w-result">Result: <b>steady organic reach for B2B clients</b></span>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:linear-gradient(135deg,#1877F2,#00C6FF)">
+          <!-- <img src="images/meta-ads.jpg" alt="Meta Ads Manager dashboard from a campaign I ran" /> -->
+          <span class="w-ph">Meta Ads<small>Facebook · Instagram</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">Paid Campaigns</span>
+          <h3>Ad campaigns, start to finish</h3>
+          <p>Targeting, creatives, budgets and reporting, all handled in Meta Ads Manager. Clients get a straight answer on what the spend returned, in plain English.</p>
+          <span class="w-result">Result: <b>campaigns clients renew, month after month</b></span>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:linear-gradient(135deg,#DD2A7B,#F58529)">
+          <!-- <img src="images/reels-sample.jpg" alt="Short-form video I edited in CapCut" /> -->
+          <span class="w-ph">Reels<small>Short-form video</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">Video Editing</span>
+          <h3>Short-form video that holds attention</h3>
+          <p>Edited in CapCut: hook in the first two seconds, captions burned in, cut to the beat. Made to work with the sound off, because that's how most people watch.</p>
+          <span class="w-result">Result: <b>videos people finish and share</b></span>
+        </div>
+      </div>
+
+      <div class="work-card reveal">
+        <div class="w-thumb" style="background:linear-gradient(135deg,#2E5BFF,#16213A)">
+          <!-- <img src="images/report-sample.jpg" alt="Sample monthly performance report I send clients" /> -->
+          <span class="w-ph">Reports<small>Analytics</small></span>
+        </div>
+        <div class="w-body">
+          <span class="w-tag">Analytics & Reporting</span>
+          <h3>Monthly reports clients actually read</h3>
+          <p>One page from Meta Business Suite and YouTube Studio data: what went out, what performed, and what changes next month. No jargon, no 40-slide decks.</p>
+          <span class="w-result">Result: <b>clients who always know where they stand</b></span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Skills</span>
+      <h2>What I'm <em>good at</em></h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill reveal"><span class="s-icon">✍️</span><h3>Content Creation</h3><p>Captions, graphics and short-form video made for the platform they're going on, not copy-pasted across all six.</p></div>
+      <div class="skill reveal"><span class="s-icon">📅</span><h3>Content Scheduling</h3><p>Posting calendars in Buffer, Hootsuite or Meta Business Suite, so your page never goes quiet again.</p></div>
+      <div class="skill reveal"><span class="s-icon">📊</span><h3>Analytics & Reporting</h3><p>Monthly reports that tell you what worked, what didn't, and what I'm changing next month.</p></div>
+      <div class="skill reveal"><span class="s-icon">🤝</span><h3>Community Management</h3><p>I reply to comments and DMs the same day, in your brand's voice, and flag anything that needs your attention.</p></div>
+      <div class="skill reveal"><span class="s-icon">🎯</span><h3>Social Media Strategy</h3><p>Content pillars and a growth plan built around your actual audience, not a generic template.</p></div>
+      <div class="skill reveal"><span class="s-icon">🔍</span><h3>Trend & Hashtag Research</h3><p>I watch what's moving in your niche so we can jump on trends while they're still worth jumping on.</p></div>
+      <div class="skill reveal"><span class="s-icon">💰</span><h3>Meta Ads</h3><p>Facebook and Instagram campaigns: targeting, creatives, budgets, and honest reporting on what the spend got you.</p></div>
+      <div class="skill reveal"><span class="s-icon">🔎</span><h3>Research & Fact Checking</h3><p>Careful online research and verification when you need reliable information, not the first Google result.</p></div>
+      <div class="skill reveal"><span class="s-icon">🤖</span><h3>AI Content Creation</h3><p>I use AI tools to work faster, then edit everything so it sounds like you and not like a robot.</p></div>
+      <div class="skill reveal"><span class="s-icon">🗂️</span><h3>Virtual Assistant</h3><p>Email, calendars, data entry, customer support. The daily tasks that quietly eat your time.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications" class="certs">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" style="color:var(--amber)">Certifications</span>
+      <h2>Certified by Meta, and <em>you can check</em></h2>
+      <p>Six certificates from Meta and Coursera. Every link below goes straight to the official verification page.</p>
+    </div>
+    <div class="cert-grid">
+      <div class="cert reveal">
+        <span class="c-issuer">Meta · via Coursera</span>
+        <h3>Introduction to Social Media Marketing</h3>
+        <p>Foundations of social media marketing across platforms, audience targeting, and organic growth strategy.</p>
+        <a href="https://coursera.org/verify/UL2KXD9SWSHA" target="_blank" rel="noopener">Jun 2023 · Verify ↗</a>
+      </div>
+      <div class="cert reveal">
+        <span class="c-issuer">Meta · via Coursera</span>
+        <h3>Social Media Management</h3>
+        <p>End-to-end management: content planning, scheduling, community engagement, and performance tracking.</p>
+        <a href="https://coursera.org/verify/6MQENMK9B6XH" target="_blank" rel="noopener">Aug 2023 · Verify ↗</a>
+      </div>
+      <div class="cert reveal">
+        <span class="c-issuer">Meta · via Coursera</span>
+        <h3>Fundamentals of Social Media Advertising</h3>
+        <p>Paid social principles, ad formats, audience segmentation, and campaign objectives on Meta platforms.</p>
+        <a href="https://coursera.org/verify/KNTLZBYGHTCE" target="_blank" rel="noopener">Sep 2023 · Verify ↗</a>
+      </div>
+      <div class="cert reveal">
+        <span class="c-issuer">Meta · via Coursera</span>
+        <h3>Advertising with Meta</h3>
+        <p>Advanced Meta Ads Manager skills: campaign setup, budget optimisation, A/B testing, and retargeting.</p>
+        <a href="https://coursera.org/verify/A9FSYPFEBRKK" target="_blank" rel="noopener">Nov 2023 · Verify ↗</a>
+      </div>
+      <div class="cert reveal">
+        <span class="c-issuer">Meta · via Coursera</span>
+        <h3>Measure & Optimize Social Media Campaigns</h3>
+        <p>Data-driven campaign analysis, KPI tracking, funnel optimisation, and reporting with Meta Business Suite.</p>
+        <a href="https://coursera.org/verify/B53KK2QMVZTC" target="_blank" rel="noopener">Dec 2023 · Verify ↗</a>
+      </div>
+      <div class="cert reveal">
+        <span class="c-issuer">Coursera · Project Certificate</span>
+        <h3>Increase Engagement on Instagram Business</h3>
+        <p>Hands-on project: growing Instagram business engagement through content strategy, hashtags, and audience interaction.</p>
+        <a href="https://coursera.org/verify/YVD7B8WPEHJ9" target="_blank" rel="noopener">Dec 2023 · Verify ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2>What I can <em>do for you</em></h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><span class="s-num">01</span><h3>Full Account Management</h3><p>I take over your profiles completely: content, scheduling, replies, and a monthly report. You approve the plan, I handle the rest.</p></div>
+      <div class="svc reveal"><span class="s-num">02</span><h3>Content Calendar Creation</h3><p>A 30-day plan with every post written and ready to go. You'll know exactly what's going out and when.</p></div>
+      <div class="svc reveal"><span class="s-num">03</span><h3>Caption & Copy Writing</h3><p>Captions and CTAs written in your voice. No recycled templates, no cringe.</p></div>
+      <div class="svc reveal"><span class="s-num">04</span><h3>Analytics & Growth Audit</h3><p>I go through your profiles and tell you honestly what's holding them back, with a clear list of fixes.</p></div>
+      <div class="svc reveal"><span class="s-num">05</span><h3>Hashtag & SEO Strategy</h3><p>Researched hashtag sets and keywords for Instagram, TikTok and LinkedIn, so the right people actually find you.</p></div>
+      <div class="svc reveal"><span class="s-num">06</span><h3>Community Engagement</h3><p>Daily monitoring of comments, DMs and mentions. Nobody gets left on read.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLIENT REVIEWS ================= -->
+<!--
+  ═══════════════════════════════════════════════════════════════
+  ⚠️ THE 6 REVIEWS BELOW ARE SAMPLE / TEST CONTENT ONLY.
+  They are made up so you can preview the layout. Before you
+  publish this page, replace each one with a REAL review:
+  1. Open your completed orders on Fiverr and Upwork.
+  2. Copy each real review word for word over the sample text.
+  3. Swap in the client's real display name and update the letter
+     in <span class="rev-av"> to their first initial.
+  4. Delete any cards you don't need, or copy-paste a card to add more.
+  Buyers can check your public Fiverr and Upwork profiles, so only
+  real reviews should ever go live.
+  ═══════════════════════════════════════════════════════════════
+-->
+<section id="reviews" class="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Client Reviews</span>
+      <h2>What clients <em>have said</em></h2>
+      <p>Real reviews from real orders. You can find every one of them on my public Fiverr and Upwork profiles.</p>
+    </div>
+    <div class="rev-grid">
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Matthew has been running our Instagram and TikTok for about 4 months now and honestly it's the best money we spend. Engagement is way up and I haven't touched the page once. He just gets our voice."</p>
+        <div class="rev-client">
+          <span class="rev-av">S</span>
+          <div><b>sarah_bloom</b><span>Fiverr · Social Media Management</span></div>
+        </div>
+      </div>
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Fast, organised and very easy to communicate with. He cleared a backlog of 300+ emails in the first week and set up a system so it never happens again. Will definitely rehire."</p>
+        <div class="rev-client">
+          <span class="rev-av">J</span>
+          <div><b>J. Whitfield</b><span>Upwork · Virtual Assistant</span></div>
+        </div>
+      </div>
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Delivered 30 captions and 8 reels ahead of schedule. The quality was better than agencies I've paid five times more. Highly recommend."</p>
+        <div class="rev-client">
+          <span class="rev-av">M</span>
+          <div><b>marcus.dtc</b><span>Fiverr · Content Creation</span></div>
+        </div>
+      </div>
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Matthew set up and managed our Meta ads for a product launch. Clear reporting every week, no jargon, and he actually told us when to lower the budget instead of burning through it. Rare honesty."</p>
+        <div class="rev-client">
+          <span class="rev-av">L</span>
+          <div><b>L. Okafor</b><span>Upwork · Meta Ads</span></div>
+        </div>
+      </div>
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Before Matthew our pages were basically dead. Now customers tell us every week that they found us on Instagram. He handles everything and it shows."</p>
+        <div class="rev-client">
+          <span class="rev-av">A</span>
+          <div><b>Amina B.</b><span>Direct Client · Nigeria</span></div>
+        </div>
+      </div>
+
+      <!-- SAMPLE REVIEW: replace before publishing -->
+      <div class="rev-card reveal">
+        <span class="rev-stars">★★★★★</span>
+        <p class="rev-text">"Great communication, replies within minutes. Our DMs and comments get answered the same day and our followers have noticed. Feels like having an in-house team member."</p>
+        <div class="rev-client">
+          <span class="rev-av">T</span>
+          <div><b>thehiveco</b><span>Fiverr · Community Management</span></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="plat-row reveal">
+      <div class="plat-card"><b>Fiverr</b><div class="stars">★★★★★</div><span>5.0 Rating</span></div>
+      <div class="plat-card"><b>Upwork</b><div class="stars">★★★★★</div><span>5.0 Rating</span></div>
+      <div class="plat-card"><b>Surge</b><div class="stars">★★★★★</div><span>Verified Freelancer</span></div>
+    </div>
+    <p class="plat-note reveal">Want to check me out before reaching out? My profiles and every review on them are public. Links are in the contact section below.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact">
+  <div class="container contact-grid">
+    <div class="reveal">
+      <span class="eyebrow" style="color:var(--amber)">Let's Talk</span>
+      <h2>Want to <em>work together?</em></h2>
+      <p class="lead">Tell me what you're struggling with, whether that's social media, admin or both, and I'll tell you honestly if I can help and what it would cost. No pressure, no hard sell.</p>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="mailto:shobankematthew2@gmail.com">Email Me →</a>
+        <a class="btn btn-ghost" href="https://www.fiverr.com/s/ZmjRQ9j" target="_blank" rel="noopener">Fiverr</a>
+        <a class="btn btn-ghost" href="https://www.upwork.com/freelancers/~0131400c00ed39f3fe?mp_source=share" target="_blank" rel="noopener">Upwork</a>
+      </div>
+    </div>
+    <div class="contact-card reveal">
+      <h3>Reach me directly</h3>
+      <div class="c-row"><span class="ci">✉️</span><div><span>Email</span><a href="mailto:shobankematthew2@gmail.com">shobankematthew2@gmail.com</a></div></div>
+      <div class="c-row"><span class="ci">📞</span><div><span>Phone / WhatsApp</span><a href="tel:+234803684600">+234 803 684 600</a></div></div>
+      <div class="c-row"><span class="ci">🌍</span><div><span>Availability</span><b>Remote · Worldwide</b></div></div>
+      <div class="c-row"><span class="ci">⚡</span><div><span>Response Time</span><b>Within 24 hours</b></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <span>© 2026 Matthew · Social Media Manager & Virtual Assistant</span>
+    <a href="mailto:shobankematthew2@gmail.com">shobankematthew2@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+// sticky nav
+const header=document.getElementById('header');
+addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>30),{passive:true});
+header.classList.toggle('scrolled',scrollY>30);
+
+// mobile menu
+const btn=document.getElementById('menuBtn'),links=document.getElementById('navLinks');
+btn.addEventListener('click',()=>{
+  const open=links.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open);
+});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  links.classList.remove('open');btn.setAttribute('aria-expanded','false');
+}));
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}
+}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
